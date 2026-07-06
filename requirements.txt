@@ -1,0 +1,6 @@
+streamlit
+requests
+SpeechRecognition
+pyttsx3
+audio-recorder-streamlit
+pyaudio
